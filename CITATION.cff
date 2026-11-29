@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Ben Green's Open Problem 82 (Littlewood's Cosine Polynomial Zero Lower Bound; Bedert 2025) in Lean 4"
+authors:
+  - family-names: "Yoo"
+    given-names: "Eonwoo"
+    orcid: "https://orcid.org/0009-0007-9145-8904"
+repository-code: "https://github.com/yooeonwoo/green-open-problem-82-lean"
+url: "https://github.com/yooeonwoo/green-open-problem-82-lean"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-11-29"
+identifiers:
+  - type: url
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000098&version=1"
+    description: "Palomar registry record PALOMAR-2026-11-28-000098 (version 1)"
+abstract: >-
+  A complete, sorry-free Lean 4 / Mathlib formalization proving Ben Green's Open
+  Problem 82 lower bound (Littlewood's problem on the zeros of cosine
+  polynomials): for every finite set of integers A of size n, the cosine
+  polynomial sum_{a in A} cos(2*pi*a*theta) has at least floor((log log n)^(1 -
+  |o(n)|)) zeros in [0, 1) for a function o(n) -> 0. This matches
+  Green82.green_82_lower_bound from google-deepmind/formal-conjectures verbatim
+  in both namespace and type. Following Benjamin Bedert (arXiv:2407.16075,
+  2025), the formalization folds signed integer frequencies into {0, 1,
+  2}-coefficient cosine polynomials, establishes the sparse-product and
+  structured-polynomial zero lower bounds via rational recurrences and
+  constant-coefficient block primitives, and includes a self-contained proof of
+  the McGehee–Pigno–Smith (1981) weighted L^1 inequality for exponential sums on
+  the unit circle.
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "formalized mathematics"
+  - "Green's 100 open problems"
+  - "Littlewood cosine polynomial problem"
+  - "harmonic analysis"
