@@ -1,5 +1,7 @@
 # Ben Green's Open Problem 82 (Littlewood's Problem on Zeros of Cosine Polynomials) in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642427.svg)](https://doi.org/10.5281/zenodo.24642427)
+
 A complete, sorry-free Lean 4 (`v4.35.0-rc2` / Mathlib `v4.35.0-rc2`) formalization of Benjamin Bedert's lower bound (`arXiv:2407.16075`, 2025) for Ben Green's Open Problem 82 (Littlewood's problem on the zeros of cosine polynomials):
 
 > **Theorem (`Green82.green_82_lower_bound`).**
